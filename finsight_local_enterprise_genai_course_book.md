@@ -22,14 +22,14 @@ This textbook is structured as a progressive build. Every module introduces a ne
 
 ### Core Modules
 
-- **Module 0: ML, DL & Transformer Foundations for Generative AI**
+- [**Module 0: ML, DL & Transformer Foundations for Generative AI**](#module-0-ml-dl--transformer-foundations-for-generative-ai)
   - Lesson 0.1: AI, ML, DL & GenAI — Core Terminology & Learning Mechanics (Features, Parameters, Loss, Backpropagation, Overfitting & Discriminative vs. Generative)
   - Lesson 0.2: Neural Networks & What "Number of Dimensions" Actually Means (Non-Linearity, GPU Parallelism, Latent Vector Space, Similarity Metrics & Parameter Scaling)
   - Lesson 0.3: History & Evolution of LLMs (N-Grams, Word2Vec, RNNs/LSTMs, Bahdanau Attention, 2017 Transformers & Encoder/Decoder Architectures)
   - Lesson 0.4: Inside the Transformer Architecture in Detail (BPE, RoPE, Scaled Dot-Product Causal Self-Attention, MHA/MQA/GQA KV-Cache Math, RMSNorm, SwiGLU, FlashAttention & MoE)
   - Lesson 0.5: The 3-Stage LLM Training Pipeline & Interview Cheat Sheet (Pre-Training, SFT, RLHF/DPO/GRPO, Perplexity & 10 Must-Know GenAI Interview Questions)
   - *Hands-On Lab 0: Implementing Core Transformer Mechanics & GQA KV-Cache Math from Scratch in Pure Python*
-* **Module 1: GenAI Foundations in Plain English**
+* [**Module 1: GenAI Foundations in Plain English**](#module-1-genai-foundations-in-plain-english)
   * Lesson 1.1: How Large Language Models Actually Work (Next-Token Prediction, Not Magic)
   * Lesson 1.2: Tokens, Context Windows, and the Hidden Memory Tax (KV Cache)
   * Lesson 1.3: Temperature, Top-P, and Controlling Randomness for Finance
@@ -37,45 +37,46 @@ This textbook is structured as a progressive build. Every module introduces a ne
   * Lesson 1.5: Quantization Math — Fitting Enterprise Models into 16GB VRAM vs. 32GB Shared RAM
   * Lesson 1.6: When Not to Use GenAI in Finance (The Calculator Rule)
   * *Hands-On Lab 1: Hardware Audit, Local Environment Setup & Exposing LLM Blind Spots*
-* **Module 2: Requirement Gathering & Feasibility**
+* [**Module 2: Requirement Gathering & Feasibility**](#module-2-requirement-gathering--feasibility)
   * Lesson 2.1: Translating Compliance Pain Points into Technical Specifications
   * Lesson 2.2: Defining Enterprise KPIs (Faithfulness, Citation Accuracy, Refusal Rate, Latency)
   * Lesson 2.3: Latency vs. Accuracy Trade-Offs Across Profile A and Profile B Hardware
   * Lesson 2.4: Data Privacy, Air-Gapped Threat Modelling, and Auditability by Design
   * *Hands-On Lab 2: Authoring the Machine-Readable FinSight Requirements & SLA Specification*
-* **Module 3: System Architecture & Component Selection**
+* [**Module 3: System Architecture & Component Selection**](#module-3-system-architecture--component-selection)
   * Lesson 3.1: Prompt Engineering vs. RAG vs. Fine-Tuning vs. Tool-Calling (Decision Matrix)
   * Lesson 3.2: Selecting the Local Inference Engine (llama.cpp vs. Ollama vs. vLLM vs. OpenVINO)
   * Lesson 3.3: Selecting the Local Vector Database (Qdrant Local vs. Chroma vs. LanceDB vs. FAISS)
   * Lesson 3.4: Selecting Local Embedding & Reranker Models Within Our Memory Budget
   * Lesson 3.5: Designing Input & Output Guardrails and Locking In the Master Blueprint
   * *Hands-On Lab 3: Architecture Decision Records (ADRs) & Dependency Lockfile Setup*
-* **Module 4: Financial Data Engineering & Ingestion Pipeline**
+* [**Module 4: Financial Data Engineering & Ingestion Pipeline**](#module-4-financial-data-engineering--ingestion-pipeline)
   * Lesson 4.1: Why Standard PDF Parsers Break on Balance Sheets and Footnotes
   * Lesson 4.2: Layout-Aware Parsing & Table Preservation (Docling vs. PyMuPDF vs. pdfplumber)
   * Lesson 4.3: Financial Chunking Strategies (Table-Aware, Section-Bound, Parent-Child)
   * Lesson 4.4: Strict Metadata Tagging (Entity, Fiscal Quarter, Filing Type, Page Number)
   * Lesson 4.5: Building and Indexing the Local Vector Store Within a 32GB RAM Ceiling
   * *Hands-On Lab 4: Building the FinSight Local Document Ingestion & Indexing Pipeline*
-* **Module 5: Core Application & Orchestration Implementation**
+* [**Module 5: Core Application & Orchestration Implementation**](#module-5-core-application--orchestration-implementation)
   * Lesson 5.1: Hybrid Retrieval (Dense Vector + BM25 Keyword Search) & Local Reranking
   * Lesson 5.2: Context Assembly & Prompt Templates with Non-Negotiable Citation Rules
   * Lesson 5.3: Deterministic Tool-Calling — Offloading Financial Ratios & Maths to Python
   * Lesson 5.4: Implementing Pre-Generation & Post-Generation Guardrails
   * Lesson 5.5: End-to-End Orchestrator with Hardware Profile Auto-Switching (Profile A / Profile B)
   * *Hands-On Lab 5: Building the Complete FinSight Local Core Query Engine*
-* **Module 6: Evaluation, Auditing & Red-Teaming**
+* [**Module 6: Evaluation, Auditing & Red-Teaming**](#module-6-evaluation-auditing--red-teaming)
   * Lesson 6.1: Designing a Financial "Golden Dataset" (Answerable, Unanswerable & Trap Queries)
   * Lesson 6.2: Deterministic Verification Checks vs. Local LLM-as-a-Judge
   * Lesson 6.3: Measuring Retrieval Recall, Context Precision, and Numerical Faithfulness
   * Lesson 6.4: Adversarial Red-Teaming (Prompt Injection in PDFs, Data Leakage & Hallucination Traps)
   * *Hands-On Lab 6: Running an Automated Local Evaluation & Compliance Audit Suite*
-* **Module 7: Local Production Deployment, LLMOps & Maintenance**
+* [**Module 7: Local Production Deployment, LLMOps & Maintenance**](#module-7-local-production-deployment-llmops--maintenance)
   * Lesson 7.1: Wrapping FinSight Local in a Production FastAPI Backend & Lightweight Local UI
   * Lesson 7.2: Local Semantic Caching & Request Queueing for Single-GPU Workstations
   * Lesson 7.3: Local Observability, Structured Tracing, and Immutable Compliance Audit Logs
   * Lesson 7.4: Zero-Downtime Document Re-Indexing and Safe Local Model Upgrades
   * *Hands-On Lab 7: Deploying, Load-Testing & Auditing FinSight Local End-to-End*
+
 
 ### Back Matter
 
